@@ -1,0 +1,10 @@
+C Program to Print all digits of a given number
+Minimum digits to be removed to make either all digits or alternating digits same
+Find smallest number with given number of digits and sum of digits under given constraints
+Program to print ASCII Value of all digits of a given number
+Print a number strictly less than a given number such that all its digits are distinct.
+Numbers of Length N having digits A and B and whose sum of digits contain only digits A and B
+Find smallest number with given number of digits and sum of digits
+Number of digits in the nth number made of given four digits
+Find the Largest number with given number of digits and sum of digits
+Maximize the given number by replacing a segment of digits with the alternate digits given
